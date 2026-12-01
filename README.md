@@ -1,4 +1,4 @@
-## 👋 Hi, I'm Jack!
+## 🫡 Hi, I'm Jack!
 
 I'm a second-year student studying **Systems Engineering**
 
