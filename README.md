@@ -10,4 +10,4 @@ My primary focus is **Embedded Systems & Edge AI**
 - **Frameworks/Libs:** NumPy, Pandas, SymPy, ROS 2
 - **Tools & Hardware:** Linux, Git, Raspberry Pi, SolidWorks, Quartus Prime, ModelSim
 
-Check out my most recent build: [Anisong](anisong.jackluk.com)
+Check out my most recent build: [Anisong](https://anisong.jackluk.com)
